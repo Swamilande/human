@@ -1,0 +1,28 @@
+#
+# File: .gitignore
+# Role: Files and folders to exclude from version control.
+# Defines: Patterns for Python virtualenvs, compiled files, node modules, and model artifacts.
+# Connected to: project development tooling and model artifacts in `models/` and `backend/model/model_files/`.
+# Responsibilities: Keep large or sensitive files out of git history.
+#
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+env/
+
+# Node
+node_modules/
+dist/
+
+# VSCode
+.vscode/
+
+# model weights
+models/
+backend/model/model_files/
+
+# env
+.env

@@ -1,0 +1,12 @@
+torch
+# File: backend/requirements.txt
+# Role: Python dependencies for the backend FastAPI server and model runtime.
+# Defines: packages required to run the backend and model pipeline.
+# Connected to: backend/app.py and backend/model/load_model.py
+# Responsibilities: Installed in a virtualenv to provide runtime libraries.
+
+fastapi
+uvicorn[standard]
+transformers
+torch
+python-dotenv
